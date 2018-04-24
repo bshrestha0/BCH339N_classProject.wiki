@@ -7,4 +7,4 @@
 * * Others (matK, clpP, accD, cemA etc ...)
   Along with 30 tRNAs and 4 rRNAs.
 
-
+![](https://github.com/bshrestha0/BCH339N_classProject/blob/master/A_thaliana.jpg)
