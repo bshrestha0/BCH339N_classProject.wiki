@@ -1,0 +1,10 @@
+**Plastome Organization in Angiosperms**
+* Plastomes in flowering plants are highly conserved and display tetrapartie genome structure.
+* Plastomes are highly compact with about 120-130 genes packed into 120-170 kb.
+* Plastid encoded protein coding genes are classified into three groups:
+* * Genetic system genes
+* * Photosynthetic genes
+* * Others (matK, clpP, accD, cemA etc ...)
+  Along with 30 tRNAs and 4 rRNAs.
+
+
