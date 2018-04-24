@@ -10,6 +10,7 @@ In our recent plastome evolution study in _Passiflora_ (Rabah and Shrestha et al
 **Gene and intron losses**
 
 Several plastid genes and introns were missing in _Passiflora_:
+![](https://github.com/bshrestha0/BCH339N_classProject/blob/master/rps7.pdf)
 
 ![](https://github.com/bshrestha0/BCH339N_classProject/blob/master/Gene_intron%20losses.png)
 
