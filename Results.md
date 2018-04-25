@@ -14,5 +14,5 @@ Pairwise identity between P. biflora and P. edulis: 84.6%(aa); 86.7%(nt)
 Pairwise identity for transit peptide: 79.4% (aa); 83.3%(nt)
 
 **Transfer of rpl32 gene to nucleus in _Passiflora_**
-
+![](https://github.com/bshrestha0/BCH339N_classProject/blob/master/rpl32mapped.png)
 
