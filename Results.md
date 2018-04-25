@@ -15,9 +15,10 @@ Pairwise identity for transit peptide: 79.4% (aa); 83.3%(nt)
 
 **Transfer of rpl32 gene to nucleus in _Passiflora_**
 
-With Trinity transcriptome assembly, I was able to identify _Passiflora biflora_ transcripts with rpl32 gene sequences. Mapping of Passiflora biflora transcript with chloroplast rpl32 from Arabidopsis thaliana using Geneious showed high sequence similarity (pairwise identidy: 75% both in nt and aa levels). The mapping result is shown below:
+With Trinity transcriptome assembly, I was able to identify _Passiflora biflora_ transcript that contains _rpl32_ sequence. Mapping of _Passiflora biflora _transcript against_Arabidopsis thaliana_ plastid rpl32 using Geneious revealed high sequence similarity match (pairwise identity of 75% both at nt and aa level). The mapping result is shown below:
 ![](https://github.com/bshrestha0/BCH339N_classProject/blob/master/rpl32mapped.png)
 
-Conserve domain database:
+Results from conserved domain database search:
+
 ![](https://github.com/bshrestha0/BCH339N_classProject/blob/master/rpl32CDD.png)
 
