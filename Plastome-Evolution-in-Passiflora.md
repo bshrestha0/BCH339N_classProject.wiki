@@ -15,12 +15,11 @@ Several plastid genes and introns were missing in _Passiflora_:
 
 _rps7_ gene in subgenus _Passiflora_ (99.5% pairwise identity)
 ![](https://github.com/bshrestha0/BCH339N_classProject/blob/master/rps7.png)
-Red - Absence of gene
-Green - Presence of gene
+Red - Absence of gene; Green - Presence of gene
 
-**Objective: To identify missing plastid genes**
+**Objective: To identify missing plastid genes using transcriptome data**
 Loss of plastid genes in _Passiflora_ plastome indicates:
 
 i) The consequence of potential evolutionary transfer of plastid genes to its nucleus, which can be verified by examining the nuclear transcripts.
 
-ii) Nuclear-encoded eukaryotic genes might have substituted the missing plastid-encoded genes in _Passiflora_
+ii) Nuclear-encoded eukaryotic genes might have substituted the missing plastid-encoded genes in _Passiflora_.
