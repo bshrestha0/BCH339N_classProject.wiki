@@ -22,3 +22,6 @@ Results from conserved domain database search:
 NCBI conserved domain database search showed _rpl32_ sequence fused with nuclear encoded copper/zinc superoxide dismutase (SOD) gene. LOCALIZER (v.1.0.4) was able to predict transit peptide with a probability of 1.0.
 ![](https://github.com/bshrestha0/BCH339N_classProject/blob/master/rpl32CDD.png)
 
+Different component of the gene including transit peptide, SOD protein and _rpl32_ amino acid sequence is shown below:
+![](https://github.com/bshrestha0/BCH339N_classProject/blob/master/rpl32_proteinAnnotation.png)
+
