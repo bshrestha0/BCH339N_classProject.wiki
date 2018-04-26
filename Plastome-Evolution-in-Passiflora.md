@@ -13,7 +13,9 @@ Several plastid genes and introns were missing in _Passiflora_:
 
 ![](https://github.com/bshrestha0/BCH339N_classProject/blob/master/Gene_intron%20losses.png)
 
-_rps7_ gene in subgenus _Passiflora_ (99.5% pairwise identity)
+
+_rps7_ gene in subgenus _Passiflora_ (99.5% pairwise identity). A pseudogene?
+
 ![](https://github.com/bshrestha0/BCH339N_classProject/blob/master/rps7.png)
 Red - Absence of gene; Green - Presence of gene
 
