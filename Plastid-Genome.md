@@ -4,7 +4,7 @@
 * Plastid encoded protein coding genes are classified into three groups:
 * * Genetic system genes
 * * Photosynthetic genes
-* * Others (matK, clpP, accD, cemA etc ...)
+* * Others (_matK_, _clpP_, _accD_, _cemA_ etc ...)
   Along with 30 tRNAs and 4 rRNAs.
 
 ![](https://github.com/bshrestha0/BCH339N_classProject/blob/master/A_thaliana.jpg)
