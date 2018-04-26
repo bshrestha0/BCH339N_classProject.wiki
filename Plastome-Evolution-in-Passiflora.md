@@ -1,6 +1,6 @@
 **_Passiflora_ plastome sequencing shows genomic rearrangements**
 
-In our recent plastome evolution study in _Passiflora_ (Rabah and Shrestha et al,, 2018) , we found that _Passiflora_ plastomes have experienced multiple independent and shared inversions, gene and introns losses and inverted repeat expansion and contraction resulting in a distinct plastome organization in each subgenus.
+In our recent plastome evolution study in _Passiflora_ (Rabah and Shrestha et al., 2018) , we found that _Passiflora_ plastomes have experienced multiple independent and shared inversions, gene and introns losses and inverted repeat expansion and contraction resulting in a distinct plastome organization in each subgenus.
 
 **Distribution of plastome rearrangements**
 ![](https://github.com/bshrestha0/BCH339N_classProject/blob/master/Figure3.png)
