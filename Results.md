@@ -21,3 +21,7 @@ NCBI conserved domain database search showed _rpl32_ sequence fused with nuclear
 Different component of the gene including transit peptide, SOD protein and _rpl32_ amino acid sequence is shown below:
 ![](https://github.com/bshrestha0/BCH339N_classProject/blob/master/rpl32_proteinAnnotation.png)
 
+Transfer of plastid rpl32 to nucleus has been known to 
+
+![](https://github.com/bshrestha0/BCH339N_classProject/blob/master/rpl32_malphigales.png)
+
