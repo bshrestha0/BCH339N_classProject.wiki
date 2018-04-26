@@ -21,7 +21,9 @@ NCBI conserved domain database search showed _rpl32_ sequence fused with nuclear
 Different component of the gene including transit peptide, SOD protein and _rpl32_ amino acid sequence is shown below:
 ![](https://github.com/bshrestha0/BCH339N_classProject/blob/master/rpl32_proteinAnnotation.png)
 
-Transfer of plastid rpl32 to nucleus has been known to 
+Plastome of Populus alba has lost _rpl32_ and plastid _rpl32_ has been identified in the nuclear genome. Similar to Passiflora, the Populus plastid rpl32 gene has acquired the sequence that encodes transit peptide and conserved N terminal portion of SOD protein. 
 
 ![](https://github.com/bshrestha0/BCH339N_classProject/blob/master/rpl32_malphigales.png)
+
+
 
