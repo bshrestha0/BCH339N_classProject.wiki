@@ -8,3 +8,4 @@
   Along with 30 tRNAs and 4 rRNAs.
 
 ![](https://github.com/bshrestha0/BCH339N_classProject/blob/master/A_thaliana.jpg)
+_Figure 3: Circular representation of Arabidopsis thaliana plastid genome._
